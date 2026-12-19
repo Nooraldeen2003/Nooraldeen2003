@@ -1,35 +1,68 @@
+
 <div align="center">
 
-# I'm Nooraldeen
+<img src="./assets/banner.png" width="100%" alt="Noor Al Deen | Software Engineer & Co-Founder at SAWA" />
 
-### Software Engineer | Backend Developer
+<br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=60A5FA&center=true&vCenter=true&width=900&lines=ASP.NET+Core+Web+API;RESTful+APIs;Entity+Framework+Core;SQL+Server;Database+Design;Backend+Development)](https://git.io/typing-svg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nooraldeen-alnasarat-7274792aa/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nooraldeen.alnasarat03@gmail.com)
+[![SAWA](https://img.shields.io/badge/SΛWΛ-7C3AED?style=flat-square&logoColor=white)](https://sawatravel.app)
 
-<a href="https://www.linkedin.com/in/nooraldeen-alnasarat-7274792aa/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="48" />
-</a>
-&nbsp;
-<a href="mailto:nooraldeen.alnasarat03@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="48" />
-</a>
+</div>
 
-<br><br>
+## About Me
 
-<img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,cs,dotnet,html,css,js,python" height="48" />
+Software Engineer & Co-Founder at SAWA, interested in building reliable backend systems, intelligent applications, and practical digital products.
 
-<br><br>
+- Backend Development & RESTful APIs
+- Database Design & Architecture
+- Artificial Intelligence & Computer Vision
+- Entrepreneurship & Product Development
 
-<img src="https://img.shields.io/badge/ASP.NET%20Core-4338CA?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/RESTful%20APIs-2563EB?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Entity%20Framework%20Core-0F766E?style=for-the-badge&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-<img src="https://img.shields.io/badge/Database%20Design-0369A1?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Backend%20Development-7C3AED?style=for-the-badge&logoColor=white" />
+## Tech Stack
 
-<br><br>
+<div align="center">
 
-Software Engineering focused on backend development, databases, and RESTful APIs.  
-Interested in digital products and game development from the technical side of building systems and features.
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,cpp,html,css,js" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,figma" />
+
+<br/><br/>
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-7C3AED?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-7C3AED?style=flat-square)
+
+</div>
+
+## Featured Projects
+
+### SΛWΛ — Travel Better Together
+
+A social travel platform connecting travelers, enabling shared travel experiences, cost sharing, and local service bookings.
+
+**Role:** Co-Founder
+
+[Visit SAWA](https://sawatravel.app)
+
+### PetSense — Intelligent Pet Care
+
+An AI-powered pet care platform combining computer vision, emotion analysis, adoption, and pet care services.
+
+**Role:** Project Lead & Backend Developer
+
+[View Repository](https://github.com/Nooraldeen2003/PetSense)
+
+---
+
+<div align="center">
+
+**Building technology with purpose.**
+
+Wadi Musa, Jordan 🇯🇴
 
 </div>
