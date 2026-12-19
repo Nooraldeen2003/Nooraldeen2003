@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/banner.png" width="100%" alt="Noor Al Deen | Software Engineer & Co-Founder at SAWA" />
+<img src="./banner.png" width="100%" alt="Noor Al Deen | Software Engineer & Co-Founder at SAWA" />
 
 <br/>
 
